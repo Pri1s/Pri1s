@@ -10,7 +10,7 @@ Computer Science @ Texas A&M University | Agentic systems, LLM infrastructure, a
 
 ## About
 
-I build systems that act, not just respond. My work centers on agentic engineering — designing pipelines where AI takes meaningful action across complex, fragmented, or real-time data. From automated job applications to high-frequency trading engines to AI-powered sports data infrastructure, I care about the gap between a model that can answer a question and a system that can actually do the work.
+I build systems that act, not just respond. My work centers on agentic engineering — designing pipelines where AI takes meaningful action across complex, fragmented, or real-time data. From automated job applications to AI-powered sports data infrastructure, I care about the gap between a model that can answer a question and designing a system around the model to make it more capable.
 
 - B.S. Computer Science, Texas A&M University, Class of 2029 · Engineering Honors
 - Software Developer at **Finch** — AI-native job application automation startup
