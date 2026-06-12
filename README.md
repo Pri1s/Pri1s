@@ -2,7 +2,7 @@
 
 Computer Science @ Texas A&M University | Agentic systems, LLM infrastructure, and real-world data pipelines
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pribiswal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pribiswal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-pribiswal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyansu-biswal-677532279/)
 [![GitHub](https://img.shields.io/badge/GitHub-pribiswal7-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/pribiswal7)
 [![Email](https://img.shields.io/badge/Email-pribiswal7@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:pribiswal7@gmail.com)
 
