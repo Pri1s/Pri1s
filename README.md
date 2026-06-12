@@ -55,7 +55,6 @@ I build systems that act, not just respond. My work centers on agentic engineeri
 | **Finch** | Python, LangChain, React, Chrome Extension | AI-powered job application startup that scrapes postings, generates tailored resumes from user documents, and autofills application fields via Chrome extension |
 | **HS Athletes API** | Python, FastAPI, Supabase, LLMs, Crawl4AI | Consolidated public API for high school sports data — AI-driven ingestion pipeline that parses fragmented unstructured sources (tweets, local recaps, PDFs) into clean relational athlete profiles; solves entity resolution and LLM cost at scale |
 | **FleetOS** | Python, FastAPI, React, Postgres | Fleet intelligence platform with real-time telemetry ingestion, dwell analytics, and a facility scoring engine that surfaces detention risk and operational inefficiencies |
-| **Janus** | C++, Node.js, React, WebSockets | Sub-10ms cross-exchange arbitrage engine across Polymarket and Kalshi — real-time order book aggregation, maker-taker execution strategy, and live React dashboard |
 | **Next Up** | Python, OpenCV, Mediapipe, LangChain | End-to-end computer vision pipeline that converts raw basketball drill footage into structured performance analytics and retrieval-grounded AI coaching feedback |
 | **Maroon Fund DDM** | Python, pandas, NumPy | Backtesting framework built around the Dip Detection Model — evaluating systematic equity strategies with focus on overfitting and live-data validity |
 
@@ -66,7 +65,7 @@ I build systems that act, not just respond. My work centers on agentic engineeri
 - Placed **9th nationally** at the CyberPatriot National Finals in Washington, D.C.
 - Named **Cyber Cup Champion** by San Antonio Mayor Ron Nirenberg as the top CyberPatriot team in Texas; awarded $2,000 scholarship and Booz Allen Hamilton internship
 - Building agentic infrastructure that closes the loop between AI reasoning and real-world action
-- Tackling high-friction data problems: fragmented sports records, real-time order books, unstructured video
+- Tackling high-friction data problems: fragmented sports records, unstructured video
 
 ---
 
