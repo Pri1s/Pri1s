@@ -12,7 +12,7 @@ Computer Science @ Texas A&M University | Agentic systems, LLM infrastructure, a
 
 I build systems that act, not just respond. My work centers on agentic engineering — designing pipelines where AI takes meaningful action across complex, fragmented, or real-time data. From automated job applications to AI-powered sports data infrastructure, I care about the gap between a model that can answer a question and designing a system around the model to make it more capable.
 
-- B.S. Computer Science, Texas A&M University, Class of 2029 · Engineering Honors
+- B.S. Computer Science, Texas A&M University, Class of 2028 · Engineering Honors
 - Software Developer at **Finch** — AI-native job application automation startup
 - Quant Engineer (Backtesting) at **Maroon Fund** — student-managed real equity portfolio
 - 9th nationally at CyberPatriot National Finals · Cyber Cup Champion, San Antonio (2025)
